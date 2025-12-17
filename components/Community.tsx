@@ -30,7 +30,7 @@ export default function Community() {
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <motion.a
-              href="https://discord.gg/hmYvw4dX"
+              href="https://discord.gg/DETxQ6MMbu"
               target="_blank"
               rel="noopener noreferrer"
               whileHover={{ y: -2 }}
@@ -40,7 +40,7 @@ export default function Community() {
               💬 Join Discord
             </motion.a>
             <motion.a
-              href="https://x.com/?lang=en"
+              href="https://x.com/Ganchotoken"
               target="_blank"
               rel="noopener noreferrer"
               whileHover={{ y: -2 }}

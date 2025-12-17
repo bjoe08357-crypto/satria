@@ -13,9 +13,9 @@ export default function Footer() {
               <div>Powered by Ganco Token ($GNCO)</div>
               <div>All rights reserved.</div>
               <div>
-                <a href="https://empireofgancho.com" target="_blank" rel="noopener noreferrer" className="hover:text-primary">empireofgancho.com</a>
-                <span className="mx-2">|</span>
                 <a href="https://ganchotoken.com" target="_blank" rel="noopener noreferrer" className="hover:text-primary">ganchotoken.com</a>
+                <span className="mx-2">|</span>
+                <a href="mailto:Contact@ganchotoken.com" className="hover:text-primary">Contact@ganchotoken.com</a>
               </div>
             </div>
           </div>
@@ -25,10 +25,10 @@ export default function Footer() {
             <a href="https://ganchotoken.gitbook.io/gancho-token/" target="_blank" rel="noopener noreferrer" className="text-sm text-subink hover:text-primary transition">
               Whitepaper
             </a>
-            <a href="https://discord.gg/hmYvw4dX" target="_blank" rel="noopener noreferrer" className="text-sm text-subink hover:text-primary transition">
+            <a href="https://discord.gg/DETxQ6MMbu" target="_blank" rel="noopener noreferrer" className="text-sm text-subink hover:text-primary transition">
               Discord
             </a>
-            <a href="https://x.com/?lang=en" target="_blank" rel="noopener noreferrer" className="text-sm text-subink hover:text-primary transition">
+            <a href="https://x.com/Ganchotoken" target="_blank" rel="noopener noreferrer" className="text-sm text-subink hover:text-primary transition">
               X
             </a>
           </div>
